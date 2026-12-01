@@ -124,7 +124,7 @@ def print_section_1():
     n_valid = sum(r["n"] for r in rows.values())
     print(f"  Total recorded trials in metadata.json : {len(md)}")
     print(f"  Content-valid trials (content = 1)     : {n_valid} across {len(rows)} participants")
-    print(f"  Clinical apraxia cut-off               : < {APRAXIA_CUTOFF:.2f} (0-3 scale)\n")
+    print(f"  Clinical apraxia cutoff                : < {APRAXIA_CUTOFF:.2f} (0-3 scale)\n")
 
     print(f"  {'Group':<25} {'n':>4} {'Total (0-3)':>16} {'Hand Post.':>14} {'Arm Post.':>14} {'Amp./Timing':>14}")
     print("  " + "-" * 89)
@@ -508,7 +508,7 @@ def export_web_data(rows, item_scores, aucs, res41, paths_test, full53):
             )
         sample_traces[item_label] = item_list
 
-    # Compact trial feature matrix (1,950 valid trials x 46 features) for live browser Ridge modelling
+    # Compact trial feature matrix (1,950 valid trials x 46 features) for live browser Ridge modeling
     trials_compact = {
         "participant": parts,
         "item": [int(i) for i in items],

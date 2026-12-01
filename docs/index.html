@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en-CA">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -59,8 +59,8 @@
   <nav class="sticky-nav" aria-label="Section navigation">
     <div class="nav-inner">
       <div class="nav-links">
-        <a href="#traces-section" class="nav-link" id="nav-traces">1. 3D Kinematics</a>
-        <a href="#sandbox-section" class="nav-link active" id="nav-sandbox">2. Final Model Sandbox</a>
+        <a href="#traces-section" class="nav-link active" id="nav-traces">1. 3D Kinematics</a>
+        <a href="#sandbox-section" class="nav-link" id="nav-sandbox">2. Final Model Sandbox</a>
         <a href="#inspector-section" class="nav-link" id="nav-inspector">3. Patient Breakdown</a>
         <a href="#atlas-section" class="nav-link" id="nav-atlas">4. Tool Battery</a>
         <a href="#figures-section" class="nav-link" id="nav-figures">Figures &amp; Code</a>
@@ -79,7 +79,7 @@
           <div class="chapter-kicker">01 &middot; Task &amp; Movement</div>
           <h2>What tool-use pantomime looks like in 3D</h2>
           <p class="section-prose">
-            Participants viewed an image of a tool and demonstrated its use without holding the object while 8 electromagnetic sensors tracked the left hand, arm, and shoulders. Trained coders scored each trial from 0 to 3 across hand posture, arm posture and trajectory, and amplitude and timing&mdash;with apraxia deficits (score &lt; 2.52) driven mainly by hand posture errors.
+            Participants viewed an image of a tool and demonstrated its use without holding the object while 8 electromagnetic sensors tracked the left hand, arm, and shoulders. Trained coders scored each trial from 0 to 3 across hand posture, arm posture and trajectory, and amplitude and timing, with apraxia deficits (score &lt; 2.52) driven mainly by hand posture errors.
           </p>
         </div>
       </div>
@@ -112,7 +112,7 @@
 
         <div style="display:flex; justify-content:space-between; align-items:baseline; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.45rem;">
           <div class="chart-title" style="margin:0;">
-            <span id="traces-3d-title">3D Wrist Trajectory in Space (cm, mean-centred)</span>
+            <span id="traces-3d-title">3D Wrist Trajectory in Space (cm, mean-centered)</span>
           </div>
           <div style="font-size:0.75rem; color:var(--text-muted); display:flex; align-items:center; gap:0.85rem; flex-wrap:wrap;">
             <span><strong style="font-size:0.85rem;">&#9675;</strong> Movement onset (0%)</span>
@@ -138,7 +138,7 @@
           <div class="chapter-kicker">02 &middot; Final Combined Model</div>
           <h2>Blending global movement profiles with tool-specific models</h2>
           <p class="section-prose">
-            From each trial we extract 46 scale-free features spanning hand posture, arm coordination, and timing. Combining a <strong>participant-level model</strong> (overall repertoire mean and variability) with <strong>39 item-level models</strong> outperforms either pathway alone&mdash;driven most strongly by distal hand kinematics (46.1% of weight).
+            From each trial we extract 46 scale-free features spanning hand posture, arm coordination, and timing. Combining a <strong>participant-level model</strong> (overall repertoire mean and variability) with <strong>39 item-level models</strong> outperforms either pathway alone, driven most strongly by distal hand kinematics (46.1% of weight).
           </p>
         </div>
         <button type="button" class="btn btn-sm" id="btn-reset-model">Reset to Final Model</button>
@@ -241,7 +241,7 @@
 
             <div class="slider-row">
               <div class="slider-header">
-                <label for="slider-cutoff" title="Threshold applied to predicted scores (clinical diagnosis fixed at manual score < 2.52)"><strong>Decision Cut-off</strong></label>
+                <label for="slider-cutoff" title="Threshold applied to predicted scores (clinical diagnosis fixed at manual score < 2.52)"><strong>Decision Cutoff</strong></label>
                 <span class="slider-val" id="val-cutoff">2.52</span>
               </div>
               <input type="range" id="slider-cutoff" min="2.15" max="2.75" step="0.01" value="2.52" />
@@ -328,7 +328,7 @@
         <div>
           <div class="kpi-grid">
             <div class="kpi-card">
-              <div class="kpi-label">Pearson <em>r</em></div>
+              <div class="kpi-label">Pearson <em style="text-transform:none;">r</em></div>
               <div class="kpi-value-row">
                 <span class="kpi-value" id="kpi-r">&mdash;</span>
                 <span class="kpi-delta neutral" id="delta-r">base</span>
@@ -401,12 +401,12 @@
                 <div style="display:grid; grid-template-columns:1fr 1fr; gap:0.75rem; align-items:center;">
                   <div>
                     <div class="chart-title"><span>Confusion Matrix</span></div>
-                    <p class="chart-hint" id="cm-hint" style="margin-bottom:0.35rem;">At 2.52 cut-off</p>
+                    <p class="chart-hint" id="cm-hint" style="margin-bottom:0.35rem;">At 2.52 cutoff</p>
                     <div class="svg-wrap" id="confusion-container"></div>
                   </div>
                   <div>
                     <div class="chart-title"><span id="roc-title">Stroke ROC</span></div>
-                    <p class="chart-hint" style="margin-bottom:0.35rem;">Red dot = active cut-off</p>
+                    <p class="chart-hint" style="margin-bottom:0.35rem;">Red dot = active cutoff</p>
                     <div class="svg-wrap" id="roc-container"></div>
                   </div>
                 </div>
@@ -435,7 +435,7 @@
           <div class="chapter-kicker">03 &middot; Patient-Level Breakdown</div>
           <h2>Why the model scores each participant the way it does</h2>
           <p class="section-prose">
-            Click any dot in the scatter plot above&mdash;or pick an example below&mdash;to see which kinematic features and individual tools pushed that person&rsquo;s predicted score up or down.
+            Click any dot in the scatter plot above, or pick an example below, to see which kinematic features and individual tools pushed that person&rsquo;s predicted score up or down.
           </p>
         </div>
       </div>
@@ -470,7 +470,7 @@
               <span>Tool-by-Tool Predictions vs. Manual Scores</span>
               <span style="font-size:0.73rem; font-weight:500; color:var(--text-muted);">Item pathway</span>
             </div>
-            <p class="chart-hint">Purple filled circles = kinematic prediction (0&ndash;3); open rings = manual coder score</p>
+            <p class="chart-hint">Largest 16 tool deviations: purple filled circles = kinematic prediction (0&ndash;3); open rings = manual coder score</p>
             <div class="svg-wrap" id="inspector-items-svg"></div>
           </div>
         </div>
@@ -484,7 +484,7 @@
       <div class="section-head">
         <div>
           <div class="chapter-kicker">04 &middot; Tool Battery &amp; Clinical Translation</div>
-          <h2>Which tools separate apraxia&mdash;and which predict most reliably</h2>
+          <h2>Which tools separate apraxia and which predict most reliably</h2>
           <p class="section-prose">
             Individual tools vary widely in how well their manual scores alone separate stroke patients with versus without apraxia (manual-score AUC = 0.50&ndash;0.82). However, a tool&rsquo;s <strong>learned reliability weight in the model</strong> is unrelated to its <strong>standalone manual-score apraxia AUC</strong> (weight vs. manual AUC: <em>r</em> = 0.10 in training [<em>n</em> = 41], <em>r</em> = 0.01 across all <em>N</em> = 53). Because the item pathway weights tools by within-item score predictability (<em>r</em> = 0.41) rather than group separation, pruning poorly discriminating items (e.g., beer mug, paper clip) while keeping discriminating, predictable tools (e.g., lipstick, iron, nail clipper, corkscrew) offers a practical path toward shorter clinical screening.
           </p>

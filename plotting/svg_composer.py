@@ -184,17 +184,19 @@ def _normalize_svg_markers(root):
                 p.attrib["style"] = st.replace("stroke-width:1pt", "stroke-width:1.33333")
 
 
-def _flatten_png_to_opaque_rgb(png_path):
-    """Composite any semi-transparent edge pixels over pure white (#ffffff) and save as 24-bit RGB."""
+def _flatten_png_to_opaque_rgb(png_path, metadata_dpi=600):
+    """Composite any semi-transparent edge pixels over pure white (#ffffff) and save as 24-bit RGB with 600 DPI metadata."""
     Image.MAX_IMAGE_PIXELS = None
     im = Image.open(png_path)
+    im.load()
     if im.mode == "RGB":
+        im.save(png_path, format="PNG", dpi=(metadata_dpi, metadata_dpi))
         return
     im = im.convert("RGBA")
     arr = np.array(im, dtype=np.float32)
     alpha = arr[..., 3:4] / 255.0
     rgb = np.clip(arr[..., :3] * alpha + 255.0 * (1.0 - alpha), 0, 255).round().astype(np.uint8)
-    Image.fromarray(rgb, mode="RGB").save(png_path, format="PNG")
+    Image.fromarray(rgb, mode="RGB").save(png_path, format="PNG", dpi=(metadata_dpi, metadata_dpi))
 
 
 def _write_svg_and_png(tree, svg_out, png_out, fallback_png_bytes=None, dpi=EXPORT_DPI):
