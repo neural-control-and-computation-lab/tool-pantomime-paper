@@ -114,7 +114,7 @@ Movement-segmented $100\text{ Hz}$ electromagnetic motion-capture array (Ascensi
 
 If you use this dataset, code, or interactive explorer, please cite:
 
-> Mulla DM, Buxbaum LJ, Wong AL, Michaels JA. Automated kinematic scoring of tool-use pantomime gestures in limb apraxia. *bioRxiv*. 2026.
+> Mulla DM, Buxbaum LJ, Wong AL, Michaels JA. Automated kinematic scoring of tool-use pantomime gestures in limb apraxia. *medRxiv*. 2026.
 
 ---
 
