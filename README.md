@@ -4,6 +4,7 @@
 <sup>1</sup>*School of Kinesiology & Health Science, York University, Toronto, ON, Canada* · <sup>2</sup>*Jefferson Moss Rehabilitation Research Institute &* <sup>3</sup>*Department of Rehabilitation Medicine, Thomas Jefferson University, Philadelphia, PA, USA* · <sup>4</sup>*Centre for Vision Research &* <sup>5</sup>*Centre for Integrative and Applied Neuroscience, York University, Toronto, ON, Canada*
 
 [![Launch Interactive Explorer](https://img.shields.io/badge/Interactive_Explorer-Launch_Live_Model_Sandbox_%E2%86%92-0A1F4D?style=for-the-badge)](https://neural-control-and-computation-lab.github.io/tool-pantomime-paper/)
+[![Preprint: medRxiv](https://img.shields.io/badge/medRxiv-10.64898%2F2026.12.01.26369437-B31B1B?style=for-the-badge)](https://www.medrxiv.org/content/10.64898/2026.12.01.26369437v1)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-1976D2?style=for-the-badge)](reproduce.py)
 [![License: MIT](https://img.shields.io/badge/License-MIT-2E7D32?style=for-the-badge)](LICENSE)
 
@@ -114,7 +115,7 @@ Movement-segmented $100\text{ Hz}$ electromagnetic motion-capture array (Ascensi
 
 If you use this dataset, code, or interactive explorer, please cite:
 
-> Mulla DM, Buxbaum LJ, Wong AL, Michaels JA. Automated kinematic scoring of tool-use pantomime gestures in limb apraxia. *medRxiv*. 2026.
+> Mulla DM, Buxbaum LJ, Wong AL, Michaels JA. Automated kinematic scoring of tool-use pantomime gestures in limb apraxia. *medRxiv*. 2026. doi:[10.64898/2026.12.01.26369437](https://doi.org/10.64898/2026.12.01.26369437)
 
 ---
 
